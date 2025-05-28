@@ -1,6 +1,6 @@
-# Adversarial Attacks on Vision-Language-Action Models
+# Adversarial Attacks on Robotic Vision-Language-Action Models
 
-This repository contains the experiments for the paper "Adversarial Attacks on Vision-Language-Action Models." 
+This repository contains the experiments for the paper "Adversarial Attacks on Robotic Vision-Language-Action Models." 
 
 ## Installation
 
